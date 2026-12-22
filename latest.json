@@ -1,4 +1,4 @@
 {
-  "version": "1.22",
-  "notes": "New: the Key Scanner keyboard types your username and password straight into the field, also in Samsung Internet. Turn it on in 🔑 → ⋮ → Key Scanner keyboard. Removed Autofill diagnostics."
+  "version": "1.23",
+  "notes": "New: the Key Scanner keyboard is now a full keyboard with the Samsung layout. Its key button types your username and password after your fingerprint. Make it the default in 🔑 → ⋮ → Key Scanner keyboard."
 }
