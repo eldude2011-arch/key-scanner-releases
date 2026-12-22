@@ -1,4 +1,4 @@
 {
-  "version": "1.20",
-  "notes": "New: Share → Key Scanner in any browser, with Copy username and Copy password. Removed the unused \"Pause after connecting\" touchpad setting."
+  "version": "1.21",
+  "notes": "New: updates download and install from the app. Share → Key Scanner: after Copy username, a notification offers Copy password; you can add a missing account on the spot; accounts also match other addresses of the same site."
 }
