@@ -1,4 +1,4 @@
 {
-  "version": "1.23",
-  "notes": "New: the Key Scanner keyboard is now a full keyboard with the Samsung layout. Its key button types your username and password after your fingerprint. Make it the default in 🔑 → ⋮ → Key Scanner keyboard."
+  "version": "1.24",
+  "notes": "New: autocorrect and suggestions on the keyboard, in Romanian and English, offline. The key on the left switches RO / EN / RO+EN / OFF; choose its options in the keyboard settings, under Autocorrect. Press delete right after a correction to undo it."
 }
