@@ -1,4 +1,4 @@
 {
-  "version": "1.19",
-  "notes": "Save passwords after signing in, update button, everything in English, autofill diagnostics for browsers."
+  "version": "1.20",
+  "notes": "New: Share → Key Scanner in any browser, with Copy username and Copy password. Removed the unused \"Pause after connecting\" touchpad setting."
 }
