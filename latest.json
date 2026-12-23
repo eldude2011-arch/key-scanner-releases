@@ -1,4 +1,4 @@
 {
-  "version": "1.24",
-  "notes": "New: autocorrect and suggestions on the keyboard, in Romanian and English, offline. The key on the left switches RO / EN / RO+EN / OFF; choose its options in the keyboard settings, under Autocorrect. Press delete right after a correction to undo it."
+  "version": "1.25",
+  "notes": "Save a backup copy outside the phone before installing.\n\nNew: safer backups (daily and weekly copies, with a visible warning when backup is off or fails), backup to Google Drive, neutral file names. The touchpad sets its own pace. Bluetooth reconnects by itself when it drops and when you open the app; after 1 hour without use everything stops (there is a checkbox in Connect). Smaller download."
 }
