@@ -1,4 +1,4 @@
 {
-  "version": "1.25",
-  "notes": "Save a backup copy outside the phone before installing.\n\nNew: safer backups (daily and weekly copies, with a visible warning when backup is off or fails), backup to Google Drive, neutral file names. The touchpad sets its own pace. Bluetooth reconnects by itself when it drops and when you open the app; after 1 hour without use everything stops (there is a checkbox in Connect). Smaller download."
+  "version": "1.26",
+  "notes": "Save a backup copy outside the phone before installing.\n\nNew: the paste key also shows a screenshot from the last 10 minutes (needs access to photos). The key button on the keyboard now works in Touchpad and types the account on the computer. Autocorrect works in any text field until you choose OFF, except passwords and the Touchpad typing box. Bluetooth makes only a few attempts when the laptop is away, and the connection log is more detailed."
 }
