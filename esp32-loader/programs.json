@@ -1,5 +1,5 @@
 {
- "rev": 1798136828,
+ "rev": 1798139960,
  "programs": [
   {
    "name": "Key Scanner",
@@ -28,8 +28,8 @@
       },
       {
        "offset": 65536,
-       "file": "app-b2c37583b1.bin",
-       "sha256": "b2c37583b1be3cdcce28e1cae907e5f4b89360fd9caf97f9678f6d5eeadf9a22"
+       "file": "app-749d850032.bin",
+       "sha256": "749d8500321316bbccbd5d37b2962a0fc9b2c8ee9af01115ec782d64eb936c2c"
       }
      ]
     },
@@ -54,8 +54,42 @@
       },
       {
        "offset": 65536,
-       "file": "app-b2c37583b1.bin",
-       "sha256": "b2c37583b1be3cdcce28e1cae907e5f4b89360fd9caf97f9678f6d5eeadf9a22"
+       "file": "app-749d850032.bin",
+       "sha256": "749d8500321316bbccbd5d37b2962a0fc9b2c8ee9af01115ec782d64eb936c2c"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Karaoke",
+   "version": "0.1",
+   "about": "Microfon USB pentru laptop sau boxă. Vocea vine prin Wi-Fi din aplicația Karaoke Mic, cu ieșirea „Placa ESP32”.",
+   "after": "Mută cablul în mufa USB a plăcii când o bagi în laptop sau boxă. Cât timp telefonul nu e conectat, auzi un bip la 3 secunde.",
+   "variants": [
+    {
+     "board": "ESP32 Max",
+     "minFlashMB": 8,
+     "files": [
+      {
+       "offset": 0,
+       "file": "bootloader-ed864c3b34.bin",
+       "sha256": "ed864c3b34243d2eb6a04063cb6d7174601af92faa1f189faab2b55f9fcd7d3c"
+      },
+      {
+       "offset": 32768,
+       "file": "partitions-148b959cbf.bin",
+       "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+      },
+      {
+       "offset": 57344,
+       "file": "boot_app0-f94c5d786a.bin",
+       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      },
+      {
+       "offset": 65536,
+       "file": "app-39f3573468.bin",
+       "sha256": "39f3573468f83ba46370a90c67afd974b01a75727f6aac29fc15e646187206c2"
       }
      ]
     }
