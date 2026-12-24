@@ -1,4 +1,4 @@
 {
-  "version": "1.28",
-  "notes": "Save a backup copy outside the phone before installing.\n\nNew: ☰ → Connection settings, remembered for each laptop or tablet: packet interval (automatic, measured or manual), large mouse packets, QoS applied right away. Nothing changes until you change it. Exit next to Check for updates closes everything; the keyboard and password filling keep working. All arrows have the same size.\n\nLarge packets and measuring need the phone removed and paired again on that device, once. Everything else works with the old pairing."
+  "version": "1.29",
+  "notes": "Passwords: inside an account, a box to type directly on the computer, with Enter and Clear. The backup line shows only in the list, and only when something is wrong.\n\nExit, Stop and Disconnect now close for good: the laptop can't reconnect by itself. Exit no longer waits for Google Drive.\n\nMeasured keeps a longer interval only if it helps and returns to shorter ones sooner. Switching laptops keeps the old one away. The log says more when a connection drops and survives Exit.\n\nNo new pairing needed. Settings are kept."
 }
