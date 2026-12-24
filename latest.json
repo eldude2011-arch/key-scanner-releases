@@ -1,4 +1,4 @@
 {
-  "version": "1.31",
-  "notes": "One active connection: when you choose Bluetooth, Wi-Fi or the dongle, the others are closed. With “Choose the connection automatically” checked, nothing changes.\n\nExit, Stop and Disconnect also cancel a connection that is still being made.\n\nIf Bluetooth gets stuck while connecting, the app cancels and tries again, then restarts its keyboard, then tells you to turn the phone's Bluetooth off and on.\n\nThe app stops retrying after repeated drops and tells you what happened. The log also notes when you leave the app.\n\nNo new pairing needed. Settings are kept."
+  "version": "1.32",
+  "notes": "New “Stable” interval in Connection settings: it tries several intervals, picks the steadiest one (never under 20 ms) and stays there. Choose it, then tap “Measure now”.\n\nIf the computer stops answering, the app tells you in about 5 seconds and types nothing, passwords included, until it answers.\n\nAfter connecting, the app waits 2 seconds before sending anything. After a drop, it tries again after 5 seconds, and a silent computer no longer changes the interval.\n\nScroll Lock goes back to how it was after measuring, even if the connection dropped meanwhile.\n\nNo new pairing needed. Settings are kept."
 }
