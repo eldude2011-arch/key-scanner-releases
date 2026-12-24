@@ -1,4 +1,4 @@
 {
-  "version": "1.26",
-  "notes": "Save a backup copy outside the phone before installing.\n\nNew: the paste key also shows a screenshot from the last 10 minutes (needs access to photos). The key button on the keyboard now works in Touchpad and types the account on the computer. Autocorrect works in any text field until you choose OFF, except passwords and the Touchpad typing box. Bluetooth makes only a few attempts when the laptop is away, and the connection log is more detailed."
+  "version": "1.27",
+  "notes": "Save a backup copy outside the phone before installing.\n\nNew: you can change the Touchpad buttons (☰ → Edit the buttons): add a second row, keys, media, shortcuts, tablet Back/Home/Recents and your own commands. Nothing changes until you edit them; risky commands ask for a second tap. When the laptop isn't found after the last attempt, Bluetooth and the background service stop; they start again when you open the app, connect, or touch the touchpad."
 }
