@@ -1,4 +1,4 @@
 {
-  "version": "1.29",
-  "notes": "Passwords: inside an account, a box to type directly on the computer, with Enter and Clear. The backup line shows only in the list, and only when something is wrong.\n\nExit, Stop and Disconnect now close for good: the laptop can't reconnect by itself. Exit no longer waits for Google Drive.\n\nMeasured keeps a longer interval only if it helps and returns to shorter ones sooner. Switching laptops keeps the old one away. The log says more when a connection drops and survives Exit.\n\nNo new pairing needed. Settings are kept."
+  "version": "1.30",
+  "notes": "Usernames and passwords come first: the delay is never measured while text is being sent, for 5 seconds after, while an account is open, or while the keyboard is up for the typing box. Typing stops a measurement that is running.\n\nThe full search for the best interval starts only from “Measure now” / “Measure again”.\n\nUsername, Password and All show “Sending…” and ignore extra taps until the text is sent.\n\nNo new pairing needed. Settings are kept."
 }
