@@ -1,0 +1,65 @@
+{
+ "rev": 1798134921,
+ "programs": [
+  {
+   "name": "Key Scanner",
+   "version": "1.7",
+   "about": "Tastatură USB pentru codurile BitLocker, parole și comenzi trimise din aplicația Key Scanner.",
+   "after": "Mută cablul în mufa USB a plăcii când o bagi în calculator: pe COM nu merge ca tastatură.",
+   "variants": [
+    {
+     "board": "ESP32-S3 Zero (4 MB)",
+     "minFlashMB": 2,
+     "files": [
+      {
+       "offset": 0,
+       "file": "bootloader-ed864c3b34.bin",
+       "sha256": "ed864c3b34243d2eb6a04063cb6d7174601af92faa1f189faab2b55f9fcd7d3c"
+      },
+      {
+       "offset": 32768,
+       "file": "partitions-148b959cbf.bin",
+       "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+      },
+      {
+       "offset": 57344,
+       "file": "boot_app0-f94c5d786a.bin",
+       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      },
+      {
+       "offset": 65536,
+       "file": "app-dc1c25f779.bin",
+       "sha256": "dc1c25f7798dc9e478a0a823e25b05ef087b76a28d50b6884c2d005fa5bb9430"
+      }
+     ]
+    },
+    {
+     "board": "ESP32-S3 N16R8 (LED pe pinul 48)",
+     "minFlashMB": 8,
+     "files": [
+      {
+       "offset": 0,
+       "file": "bootloader-ed864c3b34.bin",
+       "sha256": "ed864c3b34243d2eb6a04063cb6d7174601af92faa1f189faab2b55f9fcd7d3c"
+      },
+      {
+       "offset": 32768,
+       "file": "partitions-148b959cbf.bin",
+       "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+      },
+      {
+       "offset": 57344,
+       "file": "boot_app0-f94c5d786a.bin",
+       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      },
+      {
+       "offset": 65536,
+       "file": "app-04084df6b4.bin",
+       "sha256": "04084df6b4dd763d039c80645b7cfbb434cfdc39234352159957543ac6151277"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
