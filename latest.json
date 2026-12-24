@@ -1,4 +1,4 @@
 {
-  "version": "1.27",
-  "notes": "Save a backup copy outside the phone before installing.\n\nNew: you can change the Touchpad buttons (☰ → Edit the buttons): add a second row, keys, media, shortcuts, tablet Back/Home/Recents and your own commands. Nothing changes until you edit them; risky commands ask for a second tap. When the laptop isn't found after the last attempt, Bluetooth and the background service stop; they start again when you open the app, connect, or touch the touchpad."
+  "version": "1.28",
+  "notes": "Save a backup copy outside the phone before installing.\n\nNew: ☰ → Connection settings, remembered for each laptop or tablet: packet interval (automatic, measured or manual), large mouse packets, QoS applied right away. Nothing changes until you change it. Exit next to Check for updates closes everything; the keyboard and password filling keep working. All arrows have the same size.\n\nLarge packets and measuring need the phone removed and paired again on that device, once. Everything else works with the old pairing."
 }
