@@ -1,4 +1,4 @@
 {
-  "version": "1.30",
-  "notes": "Usernames and passwords come first: the delay is never measured while text is being sent, for 5 seconds after, while an account is open, or while the keyboard is up for the typing box. Typing stops a measurement that is running.\n\nThe full search for the best interval starts only from “Measure now” / “Measure again”.\n\nUsername, Password and All show “Sending…” and ignore extra taps until the text is sent.\n\nNo new pairing needed. Settings are kept."
+  "version": "1.31",
+  "notes": "One active connection: when you choose Bluetooth, Wi-Fi or the dongle, the others are closed. With “Choose the connection automatically” checked, nothing changes.\n\nExit, Stop and Disconnect also cancel a connection that is still being made.\n\nIf Bluetooth gets stuck while connecting, the app cancels and tries again, then restarts its keyboard, then tells you to turn the phone's Bluetooth off and on.\n\nThe app stops retrying after repeated drops and tells you what happened. The log also notes when you leave the app.\n\nNo new pairing needed. Settings are kept."
 }
