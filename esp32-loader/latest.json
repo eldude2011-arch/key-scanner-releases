@@ -1,1 +1,7 @@
-{"versionCode": 2, "version": "0.2", "notes": "Categorii pentru ESP32 Mini și ESP32 Max; Key Scanner 1.8.", "apk": "ESP32-Loader-v0.2.apk", "sha256": "8c653ddbbfd8aec4d43d76954044e5ba495b3e3cf3703d0eb07426bc43fd9b04"}
+{
+ "versionCode": 3,
+ "version": "0.3",
+ "notes": "Actualizările și programele vin acum din android-apps.",
+ "apk": "ESP32-Loader-v0.3.apk",
+ "sha256": "e8d868c31589c32e69eb97774065c6a02a965ce0d1e89b6d5e390f467f25901b"
+}
