@@ -1,4 +1,7 @@
 {
-  "version": "1.32",
-  "notes": "New “Stable” interval in Connection settings: it tries several intervals, picks the steadiest one (never under 20 ms) and stays there. Choose it, then tap “Measure now”.\n\nIf the computer stops answering, the app tells you in about 5 seconds and types nothing, passwords included, until it answers.\n\nAfter connecting, the app waits 2 seconds before sending anything. After a drop, it tries again after 5 seconds, and a silent computer no longer changes the interval.\n\nScroll Lock goes back to how it was after measuring, even if the connection dropped meanwhile.\n\nNo new pairing needed. Settings are kept."
+ "versionCode": 35,
+ "version": "1.33",
+ "notes": "Updates now come from a new place. “Update the dongle” now has firmware 1.8, for both ESP32 Mini and ESP32 Max.\n\nBluetooth is the same as in 1.32. No new pairing needed. Passwords and settings are kept.",
+ "apk": "KeyScanner-v1.33.apk",
+ "sha256": "c8404c3c78731f605773499438d67317bdec0431702fbff82df55f9a0bd1907a"
 }
